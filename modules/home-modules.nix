@@ -1,5 +1,6 @@
-{ ... }: {
+{...}: {
   flake.homeModules = {
+    agent-skills = ./_home/agent-skills.nix;
     base = ./_home/base.nix;
     cli = ./_home/cli.nix;
     common = ./_home/common.nix;

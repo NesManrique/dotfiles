@@ -1,5 +1,6 @@
-{ ... }: {
+{...}: {
   imports = [
+    ./agent-skills.nix
     ./base.nix
     ./cli.nix
     ./git.nix

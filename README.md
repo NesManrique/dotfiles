@@ -69,6 +69,35 @@ Project flakes are still the right place for pinned tool versions or
 repo-specific dependencies, but the global profile is meant to be enough for
 exploration and small projects without extra scaffolding.
 
+### Agent skills
+
+The personal keep list is managed in `modules/_home/agent-skills.nix`. It links
+individual complete skill folders into `~/.agents/skills/`, leaving that parent
+directory writable for agent-installed trials.
+
+- Matt Pocock's skills are pinned to snapshot `aaf2453` (2026-05-31).
+- Ponytail is pinned independently to `96608e0`.
+- `commit-message` is custom. The Go skills preserve the existing installation
+  as local baselines until their original sources are identified. These three
+  live in `config-files/agent-skills/`.
+- Codex's bundled skills remain managed by Codex.
+
+To change the managed selection, edit the module and apply Home Manager. To
+upgrade upstream skills, change their explicit revisions in `flake.nix`, update
+the corresponding lock entries with `nix flake update matt-skills ponytail-skills`,
+review the changed skill instructions and paths, then build and apply. Explicit
+revisions keep a normal `nixup` from selecting newer skill contents automatically.
+
+Agents can install new names as unmanaged trials. To promote a useful trial,
+record its tested source revision (or check in its custom files), add its Nix
+declaration, build, archive the old trial folder outside `~/.agents/skills/`, and
+apply Home Manager. Managed folders resolve into the read-only Nix store; edit
+their source configuration rather than using an installer to overwrite them.
+Personal Codex instructions in `config-files/codex/AGENTS.md` describe this rule.
+
+Project setup is separate: run `setup-matt-pocock-skills` once inside each project
+and commit its project-specific configuration there.
+
 ## Notes
 
 - Ubuntu WSL is managed with standalone Home Manager, not NixOS-WSL.
