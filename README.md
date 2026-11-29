@@ -26,6 +26,16 @@ configuration using an existing `home-manager` command when available, and
 otherwise falls back to `nix run`, then applies the `nestor-wsl`
 configuration.
 
+To set Nix-managed Zsh as the Ubuntu account's login shell, run this after
+applying Home Manager:
+
+```bash
+sudo "$HOME/.nix-profile/bin/wsl-use-zsh"
+```
+
+Restart apps that already have a WSL backend running, including T3 Code.
+Rerun the command after a Zsh upgrade to update the login-shell profile.
+
 ## Daily usage
 
 Apply the current configuration:

@@ -14,10 +14,24 @@ in {
     modules = [
       self.homeModules.common
       ../../_home/vscode.nix
-      {
+      ({ config, ... }: {
         home.username = "nestor";
         home.homeDirectory = "/home/nestor";
         targets.genericLinux.enable = true;
+
+        home.packages = [
+          (pkgs.writeShellScriptBin "wsl-use-zsh" ''
+            set -eu
+            profile=/nix/var/nix/profiles/wsl-login-shell
+            shell="$profile/bin/zsh"
+
+            ${pkgs.nix}/bin/nix-env --profile "$profile" --set ${config.programs.zsh.package}
+            if ! /usr/bin/grep -Fxq "$shell" /etc/shells; then
+              printf '%s\n' "$shell" >> /etc/shells
+            fi
+            /usr/sbin/usermod --shell "$shell" ${pkgs.lib.escapeShellArg config.home.username}
+          '')
+        ];
 
         programs.git = {
           settings.user = {
@@ -39,7 +53,7 @@ in {
           '';
           executable = true;
         };
-      }
+      })
     ];
   };
 }
