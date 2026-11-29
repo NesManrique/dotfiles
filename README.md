@@ -79,4 +79,5 @@ For projects that use Matt Pocock's engineering workflows, run `setup-matt-pococ
 | [`modules/_home/`](modules/_home/) and [`modules/home-modules.nix`](modules/home-modules.nix) | Reusable Home Manager modules and their flake exports |
 | [`config-files/`](config-files/) | Dotfiles and local skill sources |
 | [`scripts/`](scripts/) | Ubuntu WSL bootstrap script |
-| [`legacy-nix/`](legacy-nix/) | Previous Nix setup kept for reference |
+
+The previous Nix setup is available in [Git history](https://github.com/NesManrique/dotfiles/tree/3c80bbff2c730c8f2231bbc19cce5143a55946ae/legacy-nix).
