@@ -78,5 +78,5 @@ For projects that use Matt Pocock's engineering workflows, run `setup-matt-pococ
 | [`modules/hosts/work-macos/`](modules/hosts/work-macos/) | Future nix-darwin host slot |
 | [`modules/_home/`](modules/_home/) and [`modules/home-modules.nix`](modules/home-modules.nix) | Reusable Home Manager modules and their flake exports |
 | [`config-files/`](config-files/) | Dotfiles and local skill sources |
-| [`scripts/`](scripts/) | Bootstrap and provisioning scripts |
+| [`scripts/`](scripts/) | Ubuntu WSL bootstrap script |
 | [`legacy-nix/`](legacy-nix/) | Previous Nix setup kept for reference |
