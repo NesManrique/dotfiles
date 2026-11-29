@@ -1,5 +1,22 @@
 {
   "nodes": {
+    "allium-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795032722,
+        "narHash": "sha256-GMK0dNGYONVmEhc0xhkOaC7U1TyoGbILKJge5bt4p1A=",
+        "owner": "juxt",
+        "repo": "allium",
+        "rev": "00fbb6dc7d24ffc220d3a9cd0e4c27082d06762e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "juxt",
+        "ref": "v3.17.0",
+        "repo": "allium",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -56,17 +73,17 @@
     "matt-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1780218516,
-        "narHash": "sha256-+Px3qIMHGKvi0PK2l5H4j/4YRQ448G9kuWX28cgqPCI=",
+        "lastModified": 1793269649,
+        "narHash": "sha256-ej0ATi0BWaAx+83dBwgCQxr9J2L2qEwKhUIeIRJ03Go=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "aaf2453fbdfe7a15c07f11d861224f34ab4b53cb",
+        "rev": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
         "type": "github"
       },
       "original": {
         "owner": "mattpocock",
+        "ref": "v1.3.2",
         "repo": "skills",
-        "rev": "aaf2453fbdfe7a15c07f11d861224f34ab4b53cb",
         "type": "github"
       }
     },
@@ -156,22 +173,40 @@
     "ponytail-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1793275171,
-        "narHash": "sha256-PhPtZbeX2wBp19GtWRy+fV93+fFYZe5S487eXPDl/us=",
+        "lastModified": 1793243094,
+        "narHash": "sha256-CY0EifTY0UVc6/FPGVJjEfYEf/8QLsINQmoYYKZYh98=",
         "owner": "DietrichGebert",
         "repo": "ponytail",
-        "rev": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+        "rev": "7801d061243d7b753bad0e0b3c057cd250b11755",
         "type": "github"
       },
       "original": {
         "owner": "DietrichGebert",
+        "ref": "v5.3.3",
         "repo": "ponytail",
-        "rev": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+        "type": "github"
+      }
+    },
+    "pstack-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795929512,
+        "narHash": "sha256-03rGST7sqTAAvywOdz3iwKgiSgy740uvYJoHuJeWzak=",
+        "owner": "cursor",
+        "repo": "plugins",
+        "rev": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cursor",
+        "repo": "plugins",
+        "rev": "4d5593ed7f5d978ab643800443aad3d8c131d289",
         "type": "github"
       }
     },
     "root": {
       "inputs": {
+        "allium-skills": "allium-skills",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
@@ -180,6 +215,7 @@
         "nixpkgs": "nixpkgs",
         "nixpkgs-codex": "nixpkgs-codex",
         "ponytail-skills": "ponytail-skills",
+        "pstack-skills": "pstack-skills",
         "wrapper-modules": "wrapper-modules"
       }
     },
